@@ -297,7 +297,7 @@ dependencies = [
 [[package]]
 name = "ket-cas"
 version = "0.2.0"
-source = "git+https://github.com/nickjoven/ket.git?tag=v0.2.0#3530ad57e5ba1e33b863afa1bb1c476c64de113d"
+source = "git+https://github.com/nickjoven/ket.git?tag=v0.2.0#d6abbf473362a0fc27b188115c3178b73de6ccd6"
 dependencies = [
  "blake3",
  "serde",
@@ -307,7 +307,7 @@ dependencies = [
 [[package]]
 name = "ket-dag"
 version = "0.2.0"
-source = "git+https://github.com/nickjoven/ket.git?tag=v0.2.0#3530ad57e5ba1e33b863afa1bb1c476c64de113d"
+source = "git+https://github.com/nickjoven/ket.git?tag=v0.2.0#d6abbf473362a0fc27b188115c3178b73de6ccd6"
 dependencies = [
  "base64",
  "chrono",
